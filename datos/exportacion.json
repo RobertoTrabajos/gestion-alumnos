@@ -1,0 +1,9 @@
+[ {
+  "nombre" : "Ana",
+  "edad" : 20,
+  "ciclo" : "DAM"
+}, {
+  "nombre" : "Pedro",
+  "edad" : 25,
+  "ciclo" : "DAW"
+} ]
